@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="already_have_an_account_login">Already have an account? Login</string>
+    <string name="welcome_to_student_registration">Welcome to Student Registration</string>
+    <string name="full_name">Full Name</string>
+    <string name="enter_full_name">Enter Full Name</string>
+    <string name="student_id">Student ID</string>
+    <string name="enter_student_id">enter_student_id</string>
+    <string name="phone">Phone</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="email">Email</string>
+    <string name="email_address">Email Address</string>
+    <string name="password">Password</string>
+    <string name="register">REGISTER</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="student_ristration">Student Ristration</string>
+    <string name="student_redistration" />
+    <string name="newfull_name">Full Name</string>
+    <string name="id">Student ID</string>
+    <string name="contact">Phone</string>
+    <string name="gemail">Email</string>
+    <string name="gmail">gmail</string>
+    <string name="login">LOGIN</string>
+    <string name="email_addres">Email Address</string>
+    <string name="search" />
+</resources>
